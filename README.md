@@ -15,7 +15,7 @@
 > fatal: unable to access 'https://github.com/...': The requested URL returned error: 403
 > ```
 >
-> Enable **Settings** > **Actions** > **General** > **Workflow permissions** > **Read and write permissions**
+> Enable **Settings** → **Actions** → **General** → **Workflow permissions** → **Read and write permissions**
 
 ## Quick Start
 
